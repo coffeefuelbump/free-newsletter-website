@@ -183,7 +183,7 @@ function App() {
 
                   {error && !error.field && <p className="form-error" role="alert">{error.message}</p>}
 
-                  <button className="submit-button" type="submit" disabled={isSubmitting}>
+                  <button className="submit-button" type="submit" aria-busy={isSubmitting} disabled={isSubmitting}>
                     {isSubmitting ? content.buttonLoadingText : content.buttonText}
                     <span className={isSubmitting ? 'spinner' : 'button-arrow'} aria-hidden="true">
                       {isSubmitting ? '' : '↗'}
